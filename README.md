@@ -1,49 +1,23 @@
-
 # RISBRYCELL
-
 ### Beauty, Elegance & Confidence
 
-Welcome to **Risbrycell**, a beauty and personal care brand focused on modern cosmetics, skincare, and everyday beauty essentials.
+Risbrycell is a developing beauty and personal care brand focused on modern cosmetics, skincare and everyday beauty essentials.
 
-## About Us
-
-Risbrycell is a developing beauty brand dedicated to promoting self-care, personal style, and confidence through a modern and elegant approach to beauty.
-
-## Product Categories
-
-- Skincare Products
-- Makeup & Cosmetics
-- Hair Care
-- Body Care
-- Beauty Accessories
-- Personal Care Essentials
+## Product categories
+- Skincare
+- Makeup and cosmetics
+- Hair care
+- Body care
+- Beauty accessories
+- Personal care essentials
 - Fragrances
 
-## Our Mission
+## Website
+A static, responsive catalog concept with search, category filters, saved collections (local to the visitor's browser), category detail dialogs and original generated illustrative imagery.
 
-To make beauty and personal care an inspiring part of everyday life through thoughtful product selections and a customer-focused experience.
+The website is under development. Images are conceptual, and specific inventory, pricing, contact information and order processing are not yet available.
 
-## Our Vision
+## Open and publish
+Open index.html locally, or extract all ZIP contents into the root of the risbrycell.github.io repository. Keep the assets folder intact. Enable GitHub Pages from the main branch and root directory.
 
-To develop a recognizable beauty brand that reflects elegance, innovation, and quality.
-
-## Our Values
-
-- Quality
-- Elegance
-- Innovation
-- Integrity
-- Customer Satisfaction
-- Personal Confidence
-
-## Official Website
-
-https://risbrycell.github.io/
-
-## Project Status
-
-The Risbrycell digital storefront is currently under development.
-
----
-
-**RISBRYCELL — Discover Your Natural Beauty.**
+Planned website: https://risbrycell.github.io/

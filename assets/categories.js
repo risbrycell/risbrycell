@@ -1,0 +1,9 @@
+const categories = {
+ skin:{title:"Skincare",description:"Explore a collection concept centered on thoughtful daily skincare and simple self-care routines.",items:["Facial cleansers","Serums and moisturizers","Face masks"],alt:"Frosted serum bottle and moisturizing cream on gray stone"},
+ makeup:{title:"Makeup & cosmetics",description:"Explore versatile color, understated finishes and essentials for expressing your personal style.",items:["Lip products","Face makeup","Eye makeup"],alt:"Muted rose lipstick, makeup palette and foundation"},
+ hair:{title:"Hair care",description:"Discover everyday hair-care essentials and products for creating a personal hair-care routine.",items:["Shampoo and conditioner","Styling essentials","Hair masks"],alt:"Charcoal and silver hair-care bottles on a gray towel"},
+ body:{title:"Body care",description:"Explore a selection concept for refreshing daily body-care rituals, with simple and elegant essentials.",items:["Body lotions","Body washes","Body creams"],alt:"Gray body lotion bottle and cream jar on stone"},
+ accessories:{title:"Beauty accessories",description:"Discover practical tools and accessories for a more organized, considered beauty routine.",items:["Makeup brushes","Mirrors and applicators","Beauty organizers"],alt:"Luxury makeup brushes and silver mirror"},
+ personal:{title:"Personal care",description:"Explore everyday personal-care essentials with an elegant, minimal approach to your daily routine.",items:["Hand care","Cleansing essentials","Daily care accessories"],alt:"Soap, dispenser and hand-care tube on gray tiles"},
+ fragrance:{title:"Fragrances",description:"Explore a fragrance collection concept for different moods and everyday moments.",items:["Personal fragrances","Light fragrance styles","Fragrance accessories"],alt:"Two sculptural clear perfume bottles in a gray setting"}
+};

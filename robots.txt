@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://risbrycell.github.io/sitemap.xml
